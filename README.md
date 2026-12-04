@@ -338,6 +338,9 @@ The status of each parking slot, number of available spaces, parking condition, 
 
 ---
 
+
+
+
 ## Applications
 
 - Shopping mall parking systems
